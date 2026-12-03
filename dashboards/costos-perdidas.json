@@ -1,0 +1,464 @@
+{
+  "uid": "costos-perdidas",
+  "title": "AndysMotors | Costos y Perdidas",
+  "schemaVersion": 41,
+  "version": 1,
+  "tags": [
+    "AndysMotors",
+    "EFT"
+  ],
+  "timezone": "America/Santiago",
+  "refresh": "10s",
+  "time": {
+    "from": "now-1h",
+    "to": "now"
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Margen potencial en riesgo (CLP/min)",
+      "type": "timeseries",
+      "description": "Modelo de margen esperado, sin deduplicar clientes entre etapas; no es ingreso perdido observado. Umbral económico operativo propuesto: un agendamiento perdido equivale a CLP 279.720 de margen esperado. No corresponde a un SLA financiero.",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "(clamp_min((sum(rate(agendamientos_solicitados_total[2m])) or vector(0)) - (sum(rate(agendamientos_confirmados_total[2m])) or vector(0)), 0) * 279720 * 60) + (clamp_min((sum(rate(oportunidades_creadas_total[2m])) or vector(0)) - (sum(rate(oportunidades_vinculadas_total[2m])) or vector(0)), 0) * 186480 * 60) + (clamp_min((sum(rate(pagos_total{resultado=~\"rechazado|error\"}[2m])) or vector(0)) - 0.04 * (sum(rate(pagos_total[2m])) or vector(0)), 0) * 0.22 * 1132200 * 60)",
+          "legendFormat": "{{servicio}} {{resultado}} {{destino}} {{device}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currency:CLP",
+          "color": {
+            "mode": "palette-classic"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 1
+              },
+              {
+                "color": "red",
+                "value": 279720
+              }
+            ]
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 12,
+            "showThresholds": true,
+            "thresholdsStyle": {
+              "mode": "line"
+            }
+          },
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "area"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Margen potencial en riesgo del periodo (CLP)",
+      "type": "stat",
+      "description": " Umbral económico operativo propuesto: un agendamiento perdido equivale a CLP 279.720 de margen esperado. No corresponde a un SLA financiero.",
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "(clamp_min((sum(increase(agendamientos_solicitados_total[$__range])) or vector(0)) - (sum(increase(agendamientos_confirmados_total[$__range])) or vector(0)), 0) * 279720) + (clamp_min((sum(increase(oportunidades_creadas_total[$__range])) or vector(0)) - (sum(increase(oportunidades_vinculadas_total[$__range])) or vector(0)), 0) * 186480) + (clamp_min((sum(increase(pagos_total{resultado=~\"rechazado|error\"}[$__range])) or vector(0)) - 0.04 * (sum(increase(pagos_total[$__range])) or vector(0)), 0) * 0.22 * 1132200)",
+          "legendFormat": "{{servicio}} {{resultado}} {{destino}} {{device}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currency:CLP",
+          "color": {
+            "mode": "thresholds"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 1
+              },
+              {
+                "color": "red",
+                "value": 279720
+              }
+            ]
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 12,
+            "showThresholds": true
+          },
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "area",
+        "textMode": "value",
+        "text": {
+          "valueSize": 40
+        }
+      }
+    },
+    {
+      "id": 3,
+      "title": "Riesgo por etapa del negocio en el periodo (CLP)",
+      "type": "bargauge",
+      "description": " Umbral económico operativo propuesto: un agendamiento perdido equivale a CLP 279.720 de margen esperado. No corresponde a un SLA financiero.",
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "clamp_min((sum(increase(agendamientos_solicitados_total[$__range])) or vector(0)) - (sum(increase(agendamientos_confirmados_total[$__range])) or vector(0)), 0) * 279720",
+          "legendFormat": "Agenda"
+        },
+        {
+          "refId": "B",
+          "expr": "clamp_min((sum(increase(oportunidades_creadas_total[$__range])) or vector(0)) - (sum(increase(oportunidades_vinculadas_total[$__range])) or vector(0)), 0) * 186480",
+          "legendFormat": "CRM"
+        },
+        {
+          "refId": "C",
+          "expr": "clamp_min((sum(increase(pagos_total{resultado=~\"rechazado|error\"}[$__range])) or vector(0)) - 0.04 * (sum(increase(pagos_total[$__range])) or vector(0)), 0) * 0.22 * 1132200",
+          "legendFormat": "Pagos"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currency:CLP",
+          "color": {
+            "mode": "thresholds"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 1
+              },
+              {
+                "color": "red",
+                "value": 279720
+              }
+            ]
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 12,
+            "showThresholds": true
+          },
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "area"
+      }
+    },
+    {
+      "id": 4,
+      "title": "Costo mensual presupuestado de observabilidad (USD)",
+      "type": "stat",
+      "description": "Proyeccion bruta conservadora del entorno completo; no facturacion medida. Supuestos y precios en informe.",
+      "gridPos": {
+        "x": 12,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "vector(40.40)",
+          "legendFormat": "{{servicio}} {{resultado}} {{destino}} {{device}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currencyUSD",
+          "color": {
+            "mode": "thresholds"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 40
+              },
+              {
+                "color": "red",
+                "value": 45
+              }
+            ]
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 12,
+            "showThresholds": true
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "area",
+        "textMode": "value",
+        "text": {
+          "valueSize": 40
+        }
+      }
+    },
+    {
+      "id": 5,
+      "title": "Costo anual presupuestado (CLP, cambio 950)",
+      "type": "stat",
+      "description": "",
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "vector(40.40 * 12 * 950)",
+          "legendFormat": "{{servicio}} {{resultado}} {{destino}} {{device}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currency:CLP",
+          "color": {
+            "mode": "thresholds"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 70
+              },
+              {
+                "color": "red",
+                "value": 85
+              }
+            ]
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 12,
+            "showThresholds": true
+          },
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "area",
+        "textMode": "value",
+        "text": {
+          "valueSize": 40
+        }
+      }
+    },
+    {
+      "id": 6,
+      "title": "Impacto directo historico del post-mortem (CLP)",
+      "type": "stat",
+      "description": "Escenario historico ficticio del caso; no representa el volumen de la simulacion.",
+      "gridPos": {
+        "x": 12,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "prometheus"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "vector(154843440)",
+          "legendFormat": "{{servicio}} {{resultado}} {{destino}} {{device}}"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currency:CLP",
+          "color": {
+            "mode": "thresholds"
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": null
+              }
+            ]
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineWidth": 2,
+            "fillOpacity": 12,
+            "showThresholds": true
+          },
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "area",
+        "textMode": "value",
+        "text": {
+          "valueSize": 40
+        }
+      }
+    }
+  ]
+}

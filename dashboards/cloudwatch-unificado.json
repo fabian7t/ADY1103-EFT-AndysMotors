@@ -1,0 +1,110 @@
+{
+  "widgets": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 2,
+      "properties": {
+        "markdown": "# AndysMotors · Incidente unificado\nLos logs verifican resultados de negocio; HTTP 201 no garantiza persistencia."
+      }
+    },
+    {
+      "type": "alarm",
+      "x": 0,
+      "y": 2,
+      "width": 24,
+      "height": 3,
+      "properties": {
+        "title": "Alarma de persistencia de Agenda",
+        "alarms": [
+          "arn:aws:cloudwatch:us-west-2:798986831457:alarm:AndysMotors-AgendaSinPersistencia"
+        ]
+      }
+    },
+    {
+      "type": "log",
+      "x": 0,
+      "y": 5,
+      "width": 12,
+      "height": 7,
+      "properties": {
+        "title": "Descartes de Agenda y oportunidades sin cliente",
+        "region": "us-west-2",
+        "query": "SOURCE '/andysmotors/plataformas' | fields @timestamp, servicio, mensaje | filter mensaje in [\"agendamiento descartado sin persistir\", \"oportunidad creada sin cliente asociado\"] | stats count(*) as Eventos by bin(1m), servicio",
+        "view": "timeSeries"
+      }
+    },
+    {
+      "type": "log",
+      "x": 12,
+      "y": 5,
+      "width": 12,
+      "height": 7,
+      "properties": {
+        "title": "Latencia p95 por plataforma (ms)",
+        "region": "us-west-2",
+        "query": "SOURCE '/andysmotors/plataformas' | filter mensaje = \"peticion atendida\" | stats pct(duracion_ms,95) as p95_ms by bin(1m), servicio",
+        "view": "timeSeries"
+      }
+    },
+    {
+      "type": "log",
+      "x": 0,
+      "y": 12,
+      "width": 12,
+      "height": 7,
+      "properties": {
+        "title": "Errores HTTP por plataforma",
+        "region": "us-west-2",
+        "query": "SOURCE '/andysmotors/plataformas' | filter mensaje = \"peticion atendida\" and status >= 400 | stats count(*) as Fallas by bin(1m), servicio",
+        "view": "timeSeries"
+      }
+    },
+    {
+      "type": "log",
+      "x": 12,
+      "y": 12,
+      "width": 12,
+      "height": 7,
+      "properties": {
+        "title": "Trazabilidad de eventos de negocio",
+        "region": "us-west-2",
+        "query": "SOURCE '/andysmotors/plataformas' | fields @timestamp, servicio, mensaje, request_id, sucursal | filter nivel in [\"warn\", \"error\"] | sort @timestamp desc | limit 50",
+        "view": "table"
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 19,
+      "width": 24,
+      "height": 6,
+      "properties": {
+        "title": "Métricas derivadas de logs (eventos/min)",
+        "region": "us-west-2",
+        "stat": "Sum",
+        "period": 60,
+        "metrics": [
+          [
+            "AndysMotors",
+            "AgendamientosDescartados"
+          ],
+          [
+            "AndysMotors",
+            "OportunidadesHuerfanas"
+          ]
+        ],
+        "annotations": {
+          "horizontal": [
+            {
+              "label": "Investigar un descarte confirmado",
+              "value": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
