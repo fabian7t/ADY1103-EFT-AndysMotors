@@ -10,7 +10,6 @@ Respuesta al incidente crítico Nivel 1 INC 2026 1114
 | Empresa del caso | AndysMotors |
 | Fecha | 03/12/2026 |
 | Repositorio GitHub | https://github.com/fabian7t/ADY1103-EFT-AndysMotors |
-| Informe editable en Google Docs | https://docs.google.com/document/d/1DwcUnmKGIjtpb81vZUSeBqodqxqOrYkUgX6Zy-v27UA/edit |
 
 ## Declaración de uso de Inteligencia Artificial
 
