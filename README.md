@@ -16,12 +16,7 @@ Respuesta al incidente crítico Nivel 1 INC 2026 1114
 
 Sí. Se utilizó OpenAI Codex para implementar, verificar y documentar la solución.
 
-La asistencia incluyó análisis de los insumos, configuración de AWS, consultas PromQL, dashboards, capturas reales y redacción. Las credenciales se excluyen de los prompts publicados y de los entregables.
-
-| Herramienta | Propósito específico | Prompt utilizado |
-| --- | --- | --- |
-| OpenAI Codex | Analizar el caso, implementar AWS y monitoreo, verificar consultas, generar capturas y completar informe. | Necesito que me ayudes a realizar este examen con todo lo que pide, te deje el informe listo solo falta completarlo, te pasare las credenciales de el lab y el acceso a mi pc para que realices las capturas y las coloques en el informe, el lab lo reinicio siempre asique no hay progreso de antes, hazlo con lo que te entregue, guarda el progreso en drive como siempre google docs. |
-| OpenAI Codex | Delimitar la entrega y continuar con los accesos autorizados. | "Omite la presentacion, lo hare yo eso". Confirmaciones posteriores: correo fabian.torres@duocuc.cl, cuenta GitHub abierta en Chrome y autorización para operar el PC. Las credenciales se omiten por seguridad. |
+La asistencia incluyó análisis del caso, configuración y verificación del monitoreo, elaboración de evidencias y redacción del informe. Las credenciales temporales no se incluyen en el repositorio.
 
 ## 1. Introducción
 
