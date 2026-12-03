@@ -1,0 +1,43 @@
+{
+  "dashboard_tags": {
+    "ok": true,
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "fe177098-1997-4acf-aafc-135602e43b89",
+        "HTTPStatusCode": 200,
+        "HTTPHeaders": {
+          "x-amzn-requestid": "fe177098-1997-4acf-aafc-135602e43b89",
+          "content-type": "application/x-amz-json-1.0",
+          "content-length": "2",
+          "date": "Thu, 03 Dec 2026 03:48:27 GMT"
+        },
+        "RetryAttempts": 0
+      }
+    }
+  },
+  "cost_allocation": {
+    "ok": false,
+    "error": "An error occurred (AccessDeniedException) when calling the UpdateCostAllocationTagsStatus operation: Failed to update Cost Allocation Tag: Linked account doesn't have access to cost allocation tags."
+  },
+  "budget": {
+    "ok": true,
+    "response": {
+      "ResponseMetadata": {
+        "RequestId": "9ae80428-de84-4eca-85cb-60d91e7ada51",
+        "HTTPStatusCode": 200,
+        "HTTPHeaders": {
+          "date": "Thu, 03 Dec 2026 03:48:29 GMT",
+          "content-type": "application/x-amz-json-1.1",
+          "content-length": "2",
+          "connection": "keep-alive",
+          "x-amzn-requestid": "9ae80428-de84-4eca-85cb-60d91e7ada51",
+          "cache-control": "no-store, no-cache"
+        },
+        "RetryAttempts": 0
+      }
+    }
+  },
+  "ec2_pricing": {
+    "error": "An error occurred (AccessDeniedException) when calling the GetProducts operation: User: arn:aws:sts::798986831457:assumed-role/voclabs/user4928096=Fabian_Torres is not authorized to perform: pricing:GetProducts because no identity-based policy allows the pricing:GetProducts action"
+  }
+}

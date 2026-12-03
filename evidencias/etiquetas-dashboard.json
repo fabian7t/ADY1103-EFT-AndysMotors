@@ -1,0 +1,35 @@
+{
+  "Tags": [
+    {
+      "Key": "Proyecto",
+      "Value": "AndysMotors-EFT"
+    },
+    {
+      "Key": "CentroCosto",
+      "Value": "TI-Operaciones"
+    },
+    {
+      "Key": "Entorno",
+      "Value": "laboratorio"
+    },
+    {
+      "Key": "Responsable",
+      "Value": "FabianTorres"
+    },
+    {
+      "Key": "Servicio",
+      "Value": "observabilidad"
+    }
+  ],
+  "ResponseMetadata": {
+    "RequestId": "1c94c3d0-6703-4349-9aef-5852f63ac5a7",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "x-amzn-requestid": "1c94c3d0-6703-4349-9aef-5852f63ac5a7",
+      "content-type": "application/x-amz-json-1.0",
+      "content-length": "231",
+      "date": "Thu, 03 Dec 2026 04:18:37 GMT"
+    },
+    "RetryAttempts": 0
+  }
+}

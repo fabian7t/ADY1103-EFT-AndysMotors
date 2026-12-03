@@ -1,0 +1,303 @@
+{
+  "cpu": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "instance": "localhost:9100"
+          },
+          "value": [
+            1796269570.583,
+            "56.13786888888889"
+          ]
+        }
+      ]
+    }
+  },
+  "ram": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "instance": "localhost:9100",
+            "job": "node"
+          },
+          "value": [
+            1796269570.984,
+            "27.56111991999699"
+          ]
+        }
+      ]
+    }
+  },
+  "disk": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "device": "/dev/nvme0n1p1",
+            "fstype": "xfs",
+            "instance": "localhost:9100",
+            "job": "node",
+            "mountpoint": "/"
+          },
+          "value": [
+            1796269571.418,
+            "19.98897656879527"
+          ]
+        }
+      ]
+    }
+  },
+  "network": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "device": "ens5"
+          },
+          "value": [
+            1796269571.814,
+            "308.24917259259263"
+          ]
+        }
+      ]
+    }
+  },
+  "red": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "errors": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "latency": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "dependency": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "requests": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "confirmed": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "success": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "created": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269575.013,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "linked": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269575.406,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "payments": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "money": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269576.24,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "rejections": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "loss_minute": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269577.095,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "agenda_minute": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269577.484,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "crm_minute": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269577.869,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "payments_minute": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269578.283,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "loss_range": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269578.721,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "agenda_range": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269579.122,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "crm_range": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269579.511,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "payments_range": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796269579.949,
+            "0"
+          ]
+        }
+      ]
+    }
+  }
+}

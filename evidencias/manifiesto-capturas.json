@@ -1,0 +1,218 @@
+[
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796269869277.png",
+    "hora_chile": "2026-12-03T00:51:09.277000-03:00",
+    "sha256": "699fd6ac879135ccbf59126d63a3155650e3bb25c800fa00f416e19747361053"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796270077565.png",
+    "hora_chile": "2026-12-03T00:54:37.565000-03:00",
+    "sha256": "98956475e60f897241fe3689efa10ac0a6701976361e5e9cc7ded8c891099e65"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796270196526.png",
+    "hora_chile": "2026-12-03T00:56:36.526000-03:00",
+    "sha256": "8d9957a0a585a58aeb81675b1cad275a51a93700f8f5226a23452ea322b87fb9"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796270453383.png",
+    "hora_chile": "2026-12-03T01:00:53.383000-03:00",
+    "sha256": "70e185085e7bdf6be435cd8286e010603243a6f9bd58d7f97c0b9dca47408249"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796270489216.png",
+    "hora_chile": "2026-12-03T01:01:29.216000-03:00",
+    "sha256": "68a7816741a4df9da4c7fe6059fd8bbd9fccdfc8433d679701f88bf66642457c"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796270822027.png",
+    "hora_chile": "2026-12-03T01:07:02.027000-03:00",
+    "sha256": "45ea7428085082235f4680c1f3729a1cd125b70bdef293db7c5e91ae756b1e9d"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796270897970.png",
+    "hora_chile": "2026-12-03T01:08:17.970000-03:00",
+    "sha256": "11b6fad39c2d9c65f09958036308d35ef56737ae35edb038aa3457bc6c0f47c7"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796271016245.png",
+    "hora_chile": "2026-12-03T01:10:16.245000-03:00",
+    "sha256": "d655a9d5857f9df21cddbf60394dedadf5012e00728a9bada913c0391fd23fd1"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796271048812.png",
+    "hora_chile": "2026-12-03T01:10:48.812000-03:00",
+    "sha256": "109f00cd7ab13f3dca45353f16c9c9986bd3e087176d142f4bae627e4416b748"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796271097597.png",
+    "hora_chile": "2026-12-03T01:11:37.597000-03:00",
+    "sha256": "dd93dcf2ac13bdfaf170f3bf75e3a2cbc03c33cb16be26c889e48c2db54c8305"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796271455489.png",
+    "hora_chile": "2026-12-03T01:17:35.489000-03:00",
+    "sha256": "d5c0f2ebaface95a05283e040543baf7c4fe8f4fc3c0ef98b8357438d0602be9"
+  },
+  {
+    "dashboard": "infraestructura",
+    "archivo_origen": "infraestructura-1796271531159.png",
+    "hora_chile": "2026-12-03T01:18:51.159000-03:00",
+    "sha256": "bc7630efc1026d249c9d21647d7a87d51a0c81ce7fc4a97ba0005818238fb20f"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796269869277.png",
+    "hora_chile": "2026-12-03T00:51:09.277000-03:00",
+    "sha256": "17ffca618697e303b66b128dda7d8878e47fbaa4a7c94717257fa539fc4c6ee9"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796270077565.png",
+    "hora_chile": "2026-12-03T00:54:37.565000-03:00",
+    "sha256": "4d4500b651a08869cb7610152cf831cfe9db7738bcf0ecca2436f3b37bf7835b"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796270196526.png",
+    "hora_chile": "2026-12-03T00:56:36.526000-03:00",
+    "sha256": "9a45ed9e0a282ef0c9c914136af538c8b2976f20d8fe0ea666023e38a2d01dd5"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796270453383.png",
+    "hora_chile": "2026-12-03T01:00:53.383000-03:00",
+    "sha256": "dc88414123f05f182f8f94a22639ef375551579e7efd12e4f7ac3c37c56e0676"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796270489216.png",
+    "hora_chile": "2026-12-03T01:01:29.216000-03:00",
+    "sha256": "9c3043476d79d7050c2f412488e4d331928416d70184203c0ee11849a9a2737f"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796270822027.png",
+    "hora_chile": "2026-12-03T01:07:02.027000-03:00",
+    "sha256": "82d671cebf366218d50eae4aae7efecd0c627906da0607ad744a95c7745076ce"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796270897970.png",
+    "hora_chile": "2026-12-03T01:08:17.970000-03:00",
+    "sha256": "13763eee09b618f84ca50721216248859005a4be64d0a9d5c3a5939206e558fd"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796271016245.png",
+    "hora_chile": "2026-12-03T01:10:16.245000-03:00",
+    "sha256": "0d68a7077d77d8d28961c2cdc99b910329142cf79c5d30ec9346183e9bbff9a3"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796271048812.png",
+    "hora_chile": "2026-12-03T01:10:48.812000-03:00",
+    "sha256": "a4ff498bfb75bf77bcd221606c25afb7aa0722e864ea7b183fdcb26b06fbff22"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796271097597.png",
+    "hora_chile": "2026-12-03T01:11:37.597000-03:00",
+    "sha256": "7a8a3e1b4ce32a833845f0e614392563a2fe3b4e605a8b443246a53399ad537c"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796271455489.png",
+    "hora_chile": "2026-12-03T01:17:35.489000-03:00",
+    "sha256": "c298e4bc0fa65059663822ac0660dead568b5ffe237003c852bf9908e787eb44"
+  },
+  {
+    "dashboard": "negocio",
+    "archivo_origen": "negocio-1796271531159.png",
+    "hora_chile": "2026-12-03T01:18:51.159000-03:00",
+    "sha256": "d3db31b6eda0775dc1b422bc78f2b5b2c89681426011390f82afd2ce3dec99c6"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796270453383.png",
+    "hora_chile": "2026-12-03T01:00:53.383000-03:00",
+    "sha256": "f054be62e1d57b4cfa6658c8e48ae1f21a5d960cb9779651f8e7727fd69f9b1d"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796270489216.png",
+    "hora_chile": "2026-12-03T01:01:29.216000-03:00",
+    "sha256": "0d80406c72390d36b970faa10e3f81da5476a55711b60dee563e16b68f6325a9"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796270659273.png",
+    "hora_chile": "2026-12-03T01:04:19.273000-03:00",
+    "sha256": "8d4c26c1cc6326eb6edefcf73a0a044603df6b6074b5f039ea485c73f89adfc2"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796270822027.png",
+    "hora_chile": "2026-12-03T01:07:02.027000-03:00",
+    "sha256": "541644cc33cd64cca0d5cba0049d1561e7d436feef6adbb80eae334c79c18b82"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796270897970.png",
+    "hora_chile": "2026-12-03T01:08:17.970000-03:00",
+    "sha256": "db27e7342d4af94fbd7c9a320e89bd22c97c91c2291e16708f0152d6389f2b68"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796270942735.png",
+    "hora_chile": "2026-12-03T01:09:02.735000-03:00",
+    "sha256": "76e77e86f4b9419fc91881f9d10d13c4e73dff3ff47edcf74318edf96406284f"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796271016245.png",
+    "hora_chile": "2026-12-03T01:10:16.245000-03:00",
+    "sha256": "aec1eeefdf4fd921c614dfb6be62e077c02a84fef25e2621a0b6b6ee7736e03e"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796271048812.png",
+    "hora_chile": "2026-12-03T01:10:48.812000-03:00",
+    "sha256": "23bb8c7ca94c742f8e23a30f39176903264405817ed976c650b99ed8235ccf0f"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796271097597.png",
+    "hora_chile": "2026-12-03T01:11:37.597000-03:00",
+    "sha256": "d9371a1d2e5e19b35c0090b6b0202b789396a7b3ba1e843de4e39e799ffe4ec3"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796271289468.png",
+    "hora_chile": "2026-12-03T01:14:49.468000-03:00",
+    "sha256": "b0c18db32fb19f8001779e120fabf68e41fefb9c0a093735f7b08a650d48a62d"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796271455489.png",
+    "hora_chile": "2026-12-03T01:17:35.489000-03:00",
+    "sha256": "9bfbc53c47fd130af1aaf27caf6171004d66f0b372e2442027f52d18f927460c"
+  },
+  {
+    "dashboard": "costos",
+    "archivo_origen": "costos-1796271531159.png",
+    "hora_chile": "2026-12-03T01:18:51.159000-03:00",
+    "sha256": "2c9126f3c1b4c8539304c7985e669acba0c32e3c3a16f379a7a355665cffa439"
+  }
+]

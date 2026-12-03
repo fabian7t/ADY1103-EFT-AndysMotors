@@ -1,0 +1,169 @@
+{
+  "instance": {
+    "id": "i-0499ffa7df788ef05",
+    "type": "t3.medium",
+    "tags": [
+      {
+        "Key": "Proyecto",
+        "Value": "AndysMotors-EFT"
+      },
+      {
+        "Key": "CentroCosto",
+        "Value": "TI-Operaciones"
+      },
+      {
+        "Key": "Entorno",
+        "Value": "laboratorio"
+      },
+      {
+        "Key": "Responsable",
+        "Value": "FabianTorres"
+      },
+      {
+        "Key": "Servicio",
+        "Value": "observabilidad"
+      },
+      {
+        "Key": "Name",
+        "Value": "andys-eft-observabilidad"
+      }
+    ]
+  },
+  "volumes": [
+    {
+      "AvailabilityZoneId": "usw2-az2",
+      "Iops": 3000,
+      "Tags": [
+        {
+          "Key": "Entorno",
+          "Value": "laboratorio"
+        },
+        {
+          "Key": "CentroCosto",
+          "Value": "TI-Operaciones"
+        },
+        {
+          "Key": "Servicio",
+          "Value": "observabilidad"
+        },
+        {
+          "Key": "Proyecto",
+          "Value": "AndysMotors-EFT"
+        },
+        {
+          "Key": "Responsable",
+          "Value": "FabianTorres"
+        },
+        {
+          "Key": "Name",
+          "Value": "andys-eft-observabilidad"
+        }
+      ],
+      "VolumeType": "gp3",
+      "MultiAttachEnabled": false,
+      "Throughput": 125,
+      "Operator": {
+        "Managed": false,
+        "HiddenByDefault": false
+      },
+      "VolumeArn": "arn:aws:ec2:us-west-2:798986831457:volume/vol-02b86420b0a046c00",
+      "OwnerId": "798986831457",
+      "TrimOnAttach": "disabled",
+      "VolumeId": "vol-02b86420b0a046c00",
+      "Size": 20,
+      "SnapshotId": "snap-0ff8d8a923caef017",
+      "AvailabilityZone": "us-west-2b",
+      "State": "in-use",
+      "CreateTime": "2026-12-03 03:42:43.883000+00:00",
+      "Attachments": [
+        {
+          "DeleteOnTermination": true,
+          "EbsCardIndex": 0,
+          "AvailabilityZone": "us-west-2b",
+          "AvailabilityZoneId": "usw2-az2",
+          "TrimState": "disabled",
+          "VolumeId": "vol-02b86420b0a046c00",
+          "InstanceId": "i-0499ffa7df788ef05",
+          "Device": "/dev/xvda",
+          "State": "attached",
+          "AttachTime": "2026-12-03 03:42:43+00:00"
+        }
+      ],
+      "Encrypted": true,
+      "KmsKeyId": "arn:aws:kms:us-west-2:798986831457:key/d5f0279b-68f4-484f-912b-540aca02ef5b"
+    }
+  ],
+  "alarm": [
+    {
+      "AlarmName": "AndysMotors-AgendaSinPersistencia",
+      "AlarmArn": "arn:aws:cloudwatch:us-west-2:798986831457:alarm:AndysMotors-AgendaSinPersistencia",
+      "AlarmDescription": "Un descarte confirmado de Agenda exige investigacion inmediata: HTTP 201 no garantiza persistencia. SLO negocio 99%.",
+      "AlarmConfigurationUpdatedTimestamp": "2026-12-03 00:42:46.228000-03:00",
+      "ActionsEnabled": true,
+      "OKActions": [
+        "arn:aws:sns:us-west-2:798986831457:andys-eft-soporte"
+      ],
+      "AlarmActions": [
+        "arn:aws:sns:us-west-2:798986831457:andys-eft-soporte"
+      ],
+      "InsufficientDataActions": [],
+      "StateValue": "OK",
+      "StateReason": "Threshold Crossed: no datapoints were received for 1 period and 1 missing datapoint was treated as [NonBreaching].",
+      "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-12-03T03:44:10.388+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-12-03T03:43:00.000+0000\"}]}",
+      "StateUpdatedTimestamp": "2026-12-03 00:44:10.390000-03:00",
+      "MetricName": "AgendamientosDescartados",
+      "Namespace": "AndysMotors",
+      "Statistic": "Sum",
+      "Dimensions": [],
+      "Period": 60,
+      "EvaluationPeriods": 1,
+      "DatapointsToAlarm": 1,
+      "Threshold": 1.0,
+      "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+      "TreatMissingData": "notBreaching",
+      "StateTransitionedTimestamp": "2026-12-03 00:44:10.390000-03:00"
+    }
+  ],
+  "sns_tags": [
+    {
+      "Key": "Responsable",
+      "Value": "FabianTorres"
+    },
+    {
+      "Key": "Servicio",
+      "Value": "observabilidad"
+    },
+    {
+      "Key": "Proyecto",
+      "Value": "AndysMotors-EFT"
+    },
+    {
+      "Key": "CentroCosto",
+      "Value": "TI-Operaciones"
+    },
+    {
+      "Key": "Entorno",
+      "Value": "laboratorio"
+    }
+  ],
+  "log_tags": {
+    "tags": {
+      "Proyecto": "AndysMotors-EFT",
+      "CentroCosto": "TI-Operaciones",
+      "Entorno": "laboratorio",
+      "Responsable": "FabianTorres",
+      "Servicio": "observabilidad"
+    },
+    "ResponseMetadata": {
+      "RequestId": "47cb540f-374d-4ae6-b242-d8577c480cf8",
+      "HTTPStatusCode": 200,
+      "HTTPHeaders": {
+        "x-amzn-requestid": "47cb540f-374d-4ae6-b242-d8577c480cf8",
+        "content-type": "application/x-amz-json-1.1",
+        "content-length": "151",
+        "date": "Thu, 03 Dec 2026 03:48:32 GMT"
+      },
+      "RetryAttempts": 0
+    }
+  }
+}

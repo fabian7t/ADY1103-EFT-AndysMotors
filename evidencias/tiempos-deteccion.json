@@ -1,0 +1,49 @@
+{
+  "deteccion_agenda_texto": "La alarma de Agenda pasó a ALARM 46.4 segundos después del encendido de agenda_silenciosa (00:52:24 a 00:53:10, Chile). El correo de SNS confirmó el aviso. Frente a los 188 minutos históricos, la detección automática fue inferior a un minuto en este ensayo.",
+  "duracion_texto": "30 min 50 s de jornada acelerada, más la preparación y cierre del proceso",
+  "alarm_delay_seconds": 46.38700008392334,
+  "timings": [
+    {
+      "escenario": "agenda_silenciosa",
+      "inicio_utc": "2026-12-03T03:52:24Z",
+      "criterio": "Éxito de Agenda <99%",
+      "primera_senal_utc": "2026-12-03T03:52:54+00:00",
+      "segundos_hasta_senal": 30.0,
+      "valor": "88.3720930232558"
+    },
+    {
+      "escenario": "db_lenta",
+      "inicio_utc": "2026-12-03T03:56:49Z",
+      "criterio": "p95 de Stock >0,3 s; señal diagnóstica, no SLO contractual",
+      "primera_senal_utc": "2026-12-03T03:57:09+00:00",
+      "segundos_hasta_senal": 20.0,
+      "valor": "0.6311764705882343"
+    },
+    {
+      "escenario": "gateway_lento",
+      "inicio_utc": "2026-12-03T03:59:44Z",
+      "criterio": "p95 de dependencia gateway >3 s",
+      "primera_senal_utc": "2026-12-03T04:00:09+00:00",
+      "segundos_hasta_senal": 25.0,
+      "valor": "6.249999999999996"
+    },
+    {
+      "escenario": "crm_huerfano",
+      "inicio_utc": "2026-12-03T04:02:14Z",
+      "criterio": "Vinculación de oportunidades <99%; criterio operativo propuesto",
+      "primera_senal_utc": "2026-12-03T04:02:24+00:00",
+      "segundos_hasta_senal": 10.0,
+      "valor": "92.10526315789474"
+    },
+    {
+      "escenario": "gateway_rechazos",
+      "inicio_utc": "2026-12-03T04:03:54Z",
+      "criterio": "Rechazos del proveedor >10%; excluye errores por lentitud",
+      "primera_senal_utc": "2026-12-03T04:04:39+00:00",
+      "segundos_hasta_senal": 45.0,
+      "valor": "16.363636363636363"
+    }
+  ],
+  "bitacora": "bitacora_incidente_20261203-004624.csv",
+  "finalizado": true
+}

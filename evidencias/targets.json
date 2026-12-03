@@ -1,0 +1,209 @@
+[
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:8083",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "agenda"
+    },
+    "labels": {
+      "instance": "localhost:8083",
+      "job": "agenda"
+    },
+    "scrapePool": "agenda",
+    "scrapeUrl": "http://localhost:8083/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:8083/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:45:57.763681749Z",
+    "lastScrapeDuration": 0.003927556,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:8084",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "crm"
+    },
+    "labels": {
+      "instance": "localhost:8084",
+      "job": "crm"
+    },
+    "scrapePool": "crm",
+    "scrapeUrl": "http://localhost:8084/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:8084/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:46:08.611504734Z",
+    "lastScrapeDuration": 0.003865662,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:8086",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "gateway"
+    },
+    "labels": {
+      "instance": "localhost:8086",
+      "job": "gateway"
+    },
+    "scrapePool": "gateway",
+    "scrapeUrl": "http://localhost:8086/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:8086/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:46:04.917078606Z",
+    "lastScrapeDuration": 0.004032328,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:8404",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "haproxy"
+    },
+    "labels": {
+      "instance": "localhost:8404",
+      "job": "haproxy"
+    },
+    "scrapePool": "haproxy",
+    "scrapeUrl": "http://localhost:8404/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:8404/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:46:05.019821222Z",
+    "lastScrapeDuration": 0.002795761,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:9100",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "node"
+    },
+    "labels": {
+      "instance": "localhost:9100",
+      "job": "node"
+    },
+    "scrapePool": "node",
+    "scrapeUrl": "http://localhost:9100/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:9100/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:46:07.457645877Z",
+    "lastScrapeDuration": 0.020986798,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:8085",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "pagos"
+    },
+    "labels": {
+      "instance": "localhost:8085",
+      "job": "pagos"
+    },
+    "scrapePool": "pagos",
+    "scrapeUrl": "http://localhost:8085/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:8085/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:46:04.608059175Z",
+    "lastScrapeDuration": 0.00392882,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:9090",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "prometheus"
+    },
+    "labels": {
+      "instance": "localhost:9090",
+      "job": "prometheus"
+    },
+    "scrapePool": "prometheus",
+    "scrapeUrl": "http://localhost:9090/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:9090/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:46:07.439411967Z",
+    "lastScrapeDuration": 0.005839706,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:8082",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "stock"
+    },
+    "labels": {
+      "instance": "localhost:8082",
+      "job": "stock"
+    },
+    "scrapePool": "stock",
+    "scrapeUrl": "http://localhost:8082/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:8082/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:46:01.139216105Z",
+    "lastScrapeDuration": 0.006982244,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:8081",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "15s",
+      "__scrape_timeout__": "10s",
+      "job": "web"
+    },
+    "labels": {
+      "instance": "localhost:8081",
+      "job": "web"
+    },
+    "scrapePool": "web",
+    "scrapeUrl": "http://localhost:8081/metrics",
+    "globalUrl": "http://ip-172-31-47-186.us-west-2.compute.internal:8081/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-03T03:45:59.324203786Z",
+    "lastScrapeDuration": 0.004133614,
+    "health": "up",
+    "scrapeInterval": "15s",
+    "scrapeTimeout": "10s"
+  }
+]

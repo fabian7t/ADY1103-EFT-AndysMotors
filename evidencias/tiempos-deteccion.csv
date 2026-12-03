@@ -1,0 +1,6 @@
+escenario,inicio_utc,criterio,primera_senal_utc,segundos_hasta_senal,valor
+agenda_silenciosa,2026-12-03T03:52:24Z,Éxito de Agenda <99%,2026-12-03T03:52:54+00:00,30.0,88.3720930232558
+db_lenta,2026-12-03T03:56:49Z,"p95 de Stock >0,3 s; señal diagnóstica, no SLO contractual",2026-12-03T03:57:09+00:00,20.0,0.6311764705882343
+gateway_lento,2026-12-03T03:59:44Z,p95 de dependencia gateway >3 s,2026-12-03T04:00:09+00:00,25.0,6.249999999999996
+crm_huerfano,2026-12-03T04:02:14Z,Vinculación de oportunidades <99%; criterio operativo propuesto,2026-12-03T04:02:24+00:00,10.0,92.10526315789474
+gateway_rechazos,2026-12-03T04:03:54Z,Rechazos del proveedor >10%; excluye errores por lentitud,2026-12-03T04:04:39+00:00,45.0,16.363636363636363

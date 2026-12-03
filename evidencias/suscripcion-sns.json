@@ -1,0 +1,23 @@
+{
+  "Subscriptions": [
+    {
+      "SubscriptionArn": "arn:aws:sns:us-west-2:798986831457:andys-eft-soporte:aa6939dc-d0d4-48c1-b8f7-f637a8b758cd",
+      "Owner": "798986831457",
+      "Protocol": "email",
+      "Endpoint": "fabian.torres@duocuc.cl",
+      "TopicArn": "arn:aws:sns:us-west-2:798986831457:andys-eft-soporte"
+    }
+  ],
+  "ResponseMetadata": {
+    "RequestId": "eab7b7bc-ff57-5575-909d-d436108a7135",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "x-amzn-requestid": "eab7b7bc-ff57-5575-909d-d436108a7135",
+      "date": "Thu, 03 Dec 2026 04:18:37 GMT",
+      "content-type": "text/xml",
+      "content-length": "709",
+      "connection": "keep-alive"
+    },
+    "RetryAttempts": 0
+  }
+}

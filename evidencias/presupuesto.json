@@ -1,0 +1,53 @@
+{
+  "Budget": {
+    "BudgetName": "AndysMotors-EFT-45USD",
+    "BudgetLimit": {
+      "Amount": "45.0",
+      "Unit": "USD"
+    },
+    "CostFilters": {},
+    "CostTypes": {
+      "IncludeTax": true,
+      "IncludeSubscription": true,
+      "UseBlended": false,
+      "IncludeRefund": true,
+      "IncludeCredit": true,
+      "IncludeUpfront": true,
+      "IncludeRecurring": true,
+      "IncludeOtherSubscription": true,
+      "IncludeSupport": true,
+      "IncludeDiscount": true,
+      "UseAmortized": false
+    },
+    "TimeUnit": "MONTHLY",
+    "TimePeriod": {
+      "Start": "2026-11-30 21:00:00-03:00",
+      "End": "2087-06-14 20:00:00-04:00"
+    },
+    "CalculatedSpend": {
+      "ActualSpend": {
+        "Amount": "0.0",
+        "Unit": "USD"
+      }
+    },
+    "BudgetType": "COST",
+    "LastUpdatedTime": "2026-12-03 00:57:48.787000-03:00",
+    "HealthStatus": {
+      "Status": "HEALTHY",
+      "LastUpdatedTime": "2026-12-03 00:57:48.787000-03:00"
+    }
+  },
+  "ResponseMetadata": {
+    "RequestId": "4a1c48c7-aea8-4e6a-87ee-0607161dc19a",
+    "HTTPStatusCode": 200,
+    "HTTPHeaders": {
+      "date": "Thu, 03 Dec 2026 03:57:48 GMT",
+      "content-type": "application/x-amz-json-1.1",
+      "content-length": "639",
+      "connection": "keep-alive",
+      "x-amzn-requestid": "4a1c48c7-aea8-4e6a-87ee-0607161dc19a",
+      "cache-control": "no-store, no-cache"
+    },
+    "RetryAttempts": 0
+  }
+}
