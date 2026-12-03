@@ -1,0 +1,32 @@
+# Red host: localhost apunta a la EC2; no al contenedor aislado.
+global:
+  scrape_interval: 15s # Resolucion suficiente para detectar fallas en minutos.
+  evaluation_interval: 15s # Evalua reglas con la misma frecuencia.
+scrape_configs:
+  - job_name: prometheus # Salud del recolector.
+    static_configs:
+      - targets: ['localhost:9090']
+  - job_name: node # Metricas del host, montado como /host en node_exporter.
+    static_configs:
+      - targets: ['localhost:9100']
+  - job_name: haproxy # Vista del balanceador para contrastar con el negocio.
+    static_configs:
+      - targets: ['localhost:8404']
+  - job_name: web # RED y contadores propios de web.
+    static_configs:
+      - targets: ['localhost:8081']
+  - job_name: stock # RED y contadores propios de stock.
+    static_configs:
+      - targets: ['localhost:8082']
+  - job_name: agenda # RED y contadores propios de agenda.
+    static_configs:
+      - targets: ['localhost:8083']
+  - job_name: crm # RED y contadores propios de crm.
+    static_configs:
+      - targets: ['localhost:8084']
+  - job_name: pagos # RED y contadores propios de pagos.
+    static_configs:
+      - targets: ['localhost:8085']
+  - job_name: gateway # RED y contadores propios de gateway.
+    static_configs:
+      - targets: ['localhost:8086']

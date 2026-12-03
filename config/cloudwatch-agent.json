@@ -1,0 +1,49 @@
+{
+  "agent": {
+    "run_as_user": "root"
+  },
+  "logs": {
+    "logs_collected": {
+      "files": {
+        "collect_list": [
+          {
+            "file_path": "/var/log/andysmotors/web.log",
+            "log_group_name": "/andysmotors/plataformas",
+            "log_stream_name": "web",
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/andysmotors/stock.log",
+            "log_group_name": "/andysmotors/plataformas",
+            "log_stream_name": "stock",
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/andysmotors/agenda.log",
+            "log_group_name": "/andysmotors/plataformas",
+            "log_stream_name": "agenda",
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/andysmotors/crm.log",
+            "log_group_name": "/andysmotors/plataformas",
+            "log_stream_name": "crm",
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/andysmotors/pagos.log",
+            "log_group_name": "/andysmotors/plataformas",
+            "log_stream_name": "pagos",
+            "timezone": "UTC"
+          },
+          {
+            "file_path": "/var/log/andysmotors/gateway.log",
+            "log_group_name": "/andysmotors/plataformas",
+            "log_stream_name": "gateway",
+            "timezone": "UTC"
+          }
+        ]
+      }
+    }
+  }
+}

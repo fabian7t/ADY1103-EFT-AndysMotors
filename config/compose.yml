@@ -1,0 +1,36 @@
+# Stack separado del entorno docente; comparte la red del host Linux.
+services:
+  prometheus:
+    image: prom/prometheus:v3.5.0 # Version fijada para reproducibilidad.
+    network_mode: host # Permite recolectar los puertos publicados del caso.
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+      - --storage.tsdb.retention.time=7d # Limita retencion temporal.
+      - --storage.tsdb.retention.size=3GB # Limita crecimiento del disco.
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-data:/prometheus # Conserva series al recrear contenedores.
+  node-exporter:
+    image: prom/node-exporter:v1.9.1
+    network_mode: host
+    pid: host # Observa procesos del host.
+    restart: unless-stopped
+    command: ['--path.rootfs=/host'] # Evita medir solo el filesystem del contenedor.
+    volumes:
+      - /:/host:ro,rslave # Solo lectura; incluye montajes del host.
+  grafana:
+    image: grafana/grafana:12.1.0
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:?Definir en .env}
+      GF_USERS_ALLOW_SIGN_UP: 'false'
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./provisioning:/etc/grafana/provisioning:ro
+      - ../dashboards:/var/lib/grafana/dashboards:ro
+volumes:
+  prometheus-data: # Persistencia administrada por Docker.
+  grafana-data: # Usuarios y preferencias.
