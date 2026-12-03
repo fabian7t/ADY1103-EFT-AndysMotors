@@ -1,0 +1,7 @@
+# Importa automaticamente los tres tableros versionados.
+apiVersion: 1
+providers:
+  - name: AndysMotors
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
