@@ -5,7 +5,7 @@ Respuesta al incidente crítico Nivel 1 INC 2026 1114
 | Asignatura | ADY1103 Monitoreo y Observabilidad |
 | --- | --- |
 | Evaluación | Evaluación Final Transversal, Parte I |
-| Estudiante | Fabián Alexander Torres Guevara |
+| Estudiante | Fabián Torres|
 | Sección / Docente | 002D / Andrés Sánchez |
 | Empresa del caso | AndysMotors |
 | Fecha | 03/12/2026 |
